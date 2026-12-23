@@ -1,0 +1,40 @@
+/* Follow the visitor's light/dark system setting. */
+:root {
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    background: #121212;
+    color: #e6e6e6;
+  }
+
+  a:link {
+    color: #8ab4f8;
+  }
+
+  a:visited {
+    color: #c58af9;
+  }
+
+  /* Keep images with transparent backgrounds legible. */
+  img {
+    background: #fff;
+  }
+
+  h1 img {
+    background: none;
+  }
+
+  /* Newsletter form: its embed ships light-only inline styles. */
+  .formkit-form[data-uid] .formkit-input {
+    background: #1e1e1e !important;
+    border-color: #555 !important;
+    color: #e6e6e6 !important;
+  }
+
+  .formkit-form[data-uid] .formkit-powered-by-convertkit {
+    background-color: transparent !important;
+    filter: invert(1);
+  }
+}
